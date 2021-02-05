@@ -6,11 +6,11 @@ What directory to copy to the determined icons folder. Should be a basic GTK ico
 What directory to copy to the determined themes folder. Should be a Unity theme.
 # Dash stuff
 ## `dashena`
-`on` for a custom dash icon
-`off` for none
+`on` for a custom dash icon<br>
+`off` for none<br>
 Anything else for a broken install script.
 ## `dashico`
-This doesn't matter if `dashena` is set to off! 
+This doesn't matter if `dashena` is set to off!<br>
 What image to copy as the dash icon. 
 # Meta stuff
 ## `thmenam`
